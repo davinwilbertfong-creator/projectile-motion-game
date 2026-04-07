@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Projectile Motion Game</title>
+  <meta name="author" content="Davin.w.fong 9.7">
+  <meta name="publisher" content="Davin.w.fong 9.7">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+<div class="container">
+  <h1>🏀 Projectile Motion Game</h1>
+
+  <div class="controls">
+    <label>Angle: <span id="angleValue">45</span>°</label>
+    <input type="range" id="angle" min="0" max="90" value="45">
+
+    <label>Velocity: <span id="velocityValue">20</span> m/s</label>
+    <input type="range" id="velocity" min="5" max="50" value="20">
+
+    <div class="buttons">
+      <button id="launchBtn">🚀 Launch</button>
+      <button id="resetBtn">🔄 Reset</button>
+    </div>
+  </div>
+
+  <canvas id="canvas" width="700" height="400"></canvas>
+
+  <div class="results">
+    <div class="score-box">
+      <p>🎯 Score: <span id="scoreValue">0</span></p>
+      <p>Shots: <span id="shotsValue">0</span></p>
+      <p>Hit History: <span id="history">-</span></p>
+    </div>
+    <p>📏 Range: <span id="range">0</span> m</p>
+    <p>📊 Max Height: <span id="height">0</span> m</p>
+  </div>
+
+  <footer class="publisher">
+    © 2026 Your Name | Project by Davin.w.fong 9.7
+  </footer>
+</div>
+
+</body>
+</html>
